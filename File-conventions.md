@@ -1,5 +1,3 @@
-
-## File conventions
 Please use the file conventions below
 
 ### inc.*
